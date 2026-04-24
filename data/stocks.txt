@@ -1,0 +1,5 @@
+S01/Yaourt/200/0.5/Frais
+S02/Ordinateur/10/1200/HighTech
+S03/Beurre/150/2.0/Frais
+S04/Tablette/25/400/HighTech
+S05/Fromage/80/5.5/Frais

@@ -1,0 +1,5 @@
+B01/Inception/12.0/Standard
+B02/Avatar/12.0/3D
+B03/Interstellar/10.0/Standard
+B04/Dune/14.0/3D
+B05/Memento/9.0/Standard

@@ -1,0 +1,4 @@
+C001/Durand/2.5/Standard
+C002/Lefebvre/15.0/Express
+C003/Moreau/0.8/Standard
+C004/Petit/22.4/Express
